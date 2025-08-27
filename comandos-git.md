@@ -1,0 +1,19 @@
+# inicializar repositorio
+...
+### Presentarse ante git
+
+git config --global user.name "Su Nombre"
+git config --global user.email "cristian@mail.com"
+...
+
+
+...
+git init
+git add .
+git commi -m"Ejemplo html"
+...
+
+# GtiHub
+...
+git remote add origin https://github.com/luis50382/fullstack-bases-git.git
+...
